@@ -25,6 +25,7 @@ We've got you covered with the best tools in the industry. This curated collecti
 - **[BugBug](https://bugbug.io)**: Codeless testing for web applications.  
 - **[Selenium](https://www.selenium.dev)**: Automate web browser testing.  
 - **[Playwright](https://playwright.dev)**: Fast browser automation.  
+- **[Testence](https://github.com/kiselas/testence)**: Compare browser results with API state in pytest and inspect failures in an HTML report.
 - **[Cypress](https://www.cypress.io)**: End-to-end testing for modern web applications.  
 - **[TestCafe](https://testcafe.io)**: Node.js-based end-to-end testing.  
 - **[Appium](https://appium.io)**: Automation for mobile and desktop apps.  
